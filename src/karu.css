@@ -1,0 +1,103 @@
+body{
+    background-color: pink;
+    margin: 0;
+    font-size: 11px;
+    font-family: Poppins, sans-serif;
+}
+
+.main{
+    background-color: purple;
+    padding: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav{
+
+    margin: 0;
+}
+
+.nav-bar1{
+    background-color: #02773b;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: end;
+    padding-right: 30px;
+   padding-right: 120px;
+}
+
+.list{
+    display: flex;
+    list-style: none;
+    gap: 12px;
+    color: white;
+}
+
+.label{
+    height: 50px;
+}
+
+.nav-bar2{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.left-section{
+    padding-left: 90px;
+}
+
+.center-section{
+ padding-right: 20px;
+}
+
+.right-section{
+    padding-left: 50px;
+}
+
+.list-2{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding-left: 50px;
+}
+
+.right-section{
+ 
+}
+
+.SHS{
+    background-color: #02773b;
+    padding-top: 93px;
+    padding-bottom: 87px;
+    align-items: center;
+    display: flex;
+    color: white;
+    justify-content: center;
+}
+
+.date{
+    display: block;
+    float: left;
+    width: 58px;
+    border-right-width: 1px;
+    border-right-style: solid;
+    line-height: 1;
+    margin-top: 8px;
+    margin-right: 30px;
+    padding-right: 20px;
+    text-align: center;
+}
+
+.timetable-heading{
+    font-size: 15px;
+}
+
+.video{
+    height: 200px;
+    align-items: center;
+    justify-content: center;
+    padding-left: 80px;
+}
